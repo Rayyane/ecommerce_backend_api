@@ -1,15 +1,11 @@
-<script setup></script>
+<script setup>
+import Navbar from './components/Navbar.vue';
+import TasksPage from './views/TasksPage.vue';
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Hello world!
-  </p>
-  <router-link to="/login">
-    <button>Login</button>
-  </router-link>
-
-  <router-view></router-view>
+  <Navbar />
+  <TasksPage />
 
 </template>
 
